@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="zh-MY">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>2026 SJKC Nan Hwa LPS & PIBG AGM</title>
+    
+    <!-- Reveal.js Framework -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reset.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+    
+    <!-- Google Fonts: Elegant Serifs for Class, clear Sans for data -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        :root {
+            --bg-pearl: #FCFAF5;
+            --bg-champagne: #F2EBE1;
+            --text-navy: #1B2A47;
+            --text-espresso: #2A2421;
+            --text-mocha: #705D4D;
+            --accent-gold: #C29B57;
+            --accent-gold-light: #E8D8BA;
+            --accent-jade: #2E5A4E;
+            --positive-green: #065F46;
+        }
+
+        body {
+            background: radial-gradient(circle at 50% 0%, var(--bg-pearl) 0%, var(--bg-champagne) 100%);
+            font-family: 'Noto Serif SC', serif;
+            line-height: 1.7; 
+            color: var(--text-espresso);
+        }
+
+        .reveal .slides { text-align: center; }
+
+        /* Typography */
+        .reveal h1, .reveal h2, .reveal h3 {
+            font-family: 'Noto Serif SC', serif;
+            text-transform: none;
+            color: var(--text-navy);
+            font-weight: 700;
+            margin-bottom: 0.3em;
+            letter-spacing: 2px;
+        }
+        .reveal h1 { font-size: 3.2em; font-weight: 900; letter-spacing: 4px; text-shadow: 2px 2px 0px rgba(255,255,255,0.9); }
+        .reveal h2 { font-size: 2.6em; }
+        .reveal p, .reveal li { 
+            font-family: 'Noto Sans SC', sans-serif; 
+            color: var(--text-espresso); 
+            font-size: 1.35em; 
+            font-weight: 500; 
+            margin-bottom: 15px; 
+        }
+        
+        /* Subtitles */
+        .subtitle-my {
+            font-family: 'Lora', serif;
+            font-size: 1.25em !important;
+            color: var(--text-mocha) !important;
+            font-style: italic;
+            font-weight: 500;
+            display: block;
+            margin-bottom: 30px !important;
+            margin-top: -10px !important;
+        }
+
+        /* Delicate Dividers */
+        .elegant-divider {
+            display: flex; align-items: center; justify-content: center; margin: 30px 0; opacity: 0.8;
+        }
+        .elegant-divider::before, .elegant-divider::after {
+            content: ''; height: 1px; width: 150px; background: linear-gradient(to right, transparent, var(--accent-gold), transparent);
+        }
+        .elegant-divider span {
+            display: inline-block; width: 8px; height: 8px; background-color: var(--accent-gold); border-radius: 50%; margin: 0 15px;
+        }
+
+        /* Logo */
+        .logo-wrapper { margin: 0 auto 20px auto; }
+        .logo-wrapper img {
+            max-width: 180px; height: auto; border-radius: 4px; box-shadow: 0 8px 25px rgba(27, 42, 71, 0.08); margin: 0; background: white; padding: 5px;
+        }
+
+        /* Pristine Agenda Layout */
+        .agenda-list {
+            list-style: none !important;
+            padding: 0;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px 80px;
+            width: 85%;
+            text-align: left;
+        }
+        .agenda-list li {
+            padding: 10px 0 15px 0;
+            border-bottom: 1px solid rgba(194, 155, 87, 0.3);
+            font-size: 1.2em !important;
+            color: var(--text-navy);
+            font-family: 'Noto Serif SC', serif;
+            font-weight: 700;
+        }
+        .agenda-list li span.my {
+            display: block; font-family: 'Lora', serif; font-size: 0.85em;
+            color: var(--text-mocha); margin-top: 5px; font-weight: 500; font-style: italic;
+        }
+
+        /* Modern Executive Portrait Profile - BREATHABLE */
+        .profile-card {
+            display: flex; align-items: center; justify-content: space-between;
+            background: #FFFFFF; border-radius: 20px; padding: 50px; /* Increased padding */
+            box-shadow: 0 15px 40px rgba(27, 42, 71, 0.08);
+            border-left: 12px solid var(--accent-jade);
+            width: 88%; margin: 40px auto;
+        }
+        .profile-img {
+            width: 30%; aspect-ratio: 3/4; object-fit: cover; object-position: top;
+            border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        .profile-text {
+            width: 65%; text-align: left; padding-left: 30px; /* Added padding between img and text */
+        }
+        .profile-text h2 { text-align: left; font-size: 2.6em; margin-bottom: 15px; } /* Breathable margin */
+        .profile-text .subtitle-my { text-align: left; margin-bottom: 40px !important; } /* Giant breathable gap */
+        .profile-text h3 { font-size: 3em; color: var(--text-navy); margin-top: 20px; margin-bottom: 5px; }
+        .profile-text p.name-roman { font-family: 'Lora', serif; font-size: 1.6em; color: var(--accent-gold); font-weight: 700; margin-top: 0; }
+
+        /* Multi-column Layouts */
+        .split-layout { display: flex; justify-content: space-between; align-items: center; width: 95%; margin: 0 auto; }
+        .left-col { width: 42%; text-align: left; }
+        .right-col { width: 54%; text-align: left; }
+
+        /* The Golden Financial Panel */
+        .golden-panel {
+            background: linear-gradient(135deg, #DFCA9B 0%, #C29B57 100%);
+            border-radius: 15px; padding: 40px 30px; box-shadow: 0 15px 30px rgba(194, 155, 87, 0.3);
+            color: #fff; text-align: center; border: 2px solid #E8D8BA;
+        }
+        .golden-panel h3 { color: #fff; font-size: 1.6em; text-shadow: 1px 1px 2px rgba(0,0,0,0.2); margin-bottom: 5px; }
+        .golden-panel p.my-text { font-family: 'Lora', serif; font-style: italic; font-size: 1em; color: rgba(255,255,255,0.9); margin-bottom: 15px; margin-top: -5px; }
+        .golden-panel .amount { 
+            font-size: 2.8em; font-weight: 900; color: var(--text-navy); 
+            background: rgba(255,255,255,0.9); border-radius: 10px; padding: 10px; margin-bottom: 30px;
+            box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Chart Containers */
+        .chart-grid { display: flex; flex-direction: column; gap: 20px; height: 500px; }
+        .chart-box { background: rgba(255,255,255,0.6); border-radius: 12px; padding: 15px; height: 48%; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
+
+        /* Principal's List */
+        .achievement-list { list-style: none; padding: 0; }
+        .achievement-list li { 
+            background: #FFFFFF; padding: 20px 25px; border-radius: 10px; border-left: 6px solid var(--accent-gold); margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .achievement-list li h4 { font-size: 1.4em; color: var(--text-navy); margin-bottom: 5px; }
+        .achievement-list li p { font-size: 1.1em; color: var(--text-mocha); margin-bottom: 0; font-family: 'Lora', serif; }
+
+        /* Activity Grid - Fixed Clown Photo */
+        .photo-grid {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 20px; width: 100%;
+        }
+        .photo-grid img { 
+            width: 100%; height: 230px; 
+            object-fit: cover; 
+            border-radius: 10px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); border: 4px solid white; 
+        }
+        /* SPECIFIC FIX FOR CLOWN PHOTO (1st Image) */
+        .photo-grid img:nth-child(1) {
+            object-position: center 15%; /* Perfect head-to-waist framing */
+        }
+
+        /* Subtle Music Icon */
+        .music-icon-btn {
+            position: absolute;
+            bottom: -50px;
+            left: 50%;
+            transform: translateX(-50%);
+            cursor: pointer;
+            opacity: 0.6;
+            transition: all 0.3s ease;
+            font-size: 2em;
+        }
+        .music-icon-btn:hover {
+            opacity: 1;
+            transform: translateX(-50%) scale(1.1);
+        }
+        .music-playing {
+            animation: pulse 1.5s infinite;
+            color: var(--accent-jade);
+            opacity: 1;
+        }
+        @keyframes pulse {
+            0% { transform: translateX(-50%) scale(1); }
+            50% { transform: translateX(-50%) scale(1.1); text-shadow: 0 0 10px rgba(46,90,78,0.5); }
+            100% { transform: translateX(-50%) scale(1); }
+        }
+
+        /* Notice Boxes */
+        .notice-box {
+            background: rgba(255, 255, 255, 0.8);
+            border: 1px solid var(--accent-gold); border-radius: 12px; padding: 40px; margin: 30px auto 0 auto;
+            box-shadow: 0 10px 30px rgba(194, 155, 87, 0.1); width: 80%;
+        }
+
+        .flex-center { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; position: relative; }
+
+    </style>
+</head>
+<body>
+
+    <!-- Veridical Audio Source -->
+    <audio id="bgMusic" loop>
+        <source src="https://g-74426567-eng.github.io/cd/cd1.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- Slide 1: Title Slide with Subtle Music Icon -->
+            <section data-transition="fade">
+                <div class="flex-center" style="padding-top: 20px;">
+                    <div class="logo-wrapper">
+                        <img src="https://i.postimg.cc/htX5QrPQ/20251117-090239.jpg" alt="SJKC Nan Hwa Logo">
+                    </div>
+                    
+                    <h2 style="font-size: 2.2em; letter-spacing: 5px;">武吉港脚南华学校</h2>
+                    <span class="subtitle-my" style="font-size: 1.2em !important; margin-bottom: 10px !important;">SJKC NAN HWA, BUKIT KANGKAR</span>
+                    
+                    <div class="elegant-divider" style="margin: 15px 0;"><span></span></div>
+
+                    <h1 style="color: var(--accent-jade); font-size: 3em;">2026年 董家协会员大会</h1>
+                    <span class="subtitle-my" style="font-size: 1.3em !important; margin-bottom: 20px !important;">Mesyuarat Agung Tahunan LPS & PIBG 2026</span>
+                    
+                    <div style="margin-bottom: 20px;">
+                        <p><strong>日期 (Tarikh):</strong> 13.03.2026 (星期五 Jumaat)</p>
+                        <p><strong>时间 (Masa):</strong> 上午 11:00 正 (11:00 Pagi)</p>
+                        <p><strong>地点 (Tempat):</strong> 南华学校礼堂 (Dewan Sekolah)</p>
+                    </div>
+
+                    <!-- Subtle Elegant Music Icon -->
+                    <div class="music-icon-btn" onclick="toggleMusic()" id="musicIcon" title="Play/Pause Background Music">
+                        🎵
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 2: Agenda -->
+            <section data-transition="slide">
+                <div style="padding-top: 30px;">
+                    <h2>大会议程</h2>
+                    <span class="subtitle-my" style="margin-bottom: 40px !important;">Agenda Mesyuarat</span>
+                    
+                    <ul class="agenda-list">
+                        <li>1. 董事长致词 <span class="my">Ucapan Pengerusi LPS</span></li>
+                        <li>2. 家协主席致词 <span class="my">Ucapan Pengerusi PIBG</span></li>
+                        <li>3. 校长报告 <span class="my">Laporan Guru Besar</span></li>
+                        <li>4. 复准前期议案 <span class="my">Pengesahan Minit Lalu</span></li>
+                        <li>5. 秘书报告 <span class="my">Laporan Setiausaha</span></li>
+                        <li>6. 财政报告 <span class="my">Laporan Kewangan</span></li>
+                        <li>7. 讨论通过提案 <span class="my">Perbahasan Usul</span></li>
+                        <li>8. 宣布初选名单 <span class="my">Senarai AJK Baharu</span></li>
+                        <li style="grid-column: span 2; text-align: center; border-bottom: none; color: var(--accent-jade);">
+                            9. 其他事项 <span class="my">Hal-hal Lain</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Slide 3: Chairman's Profile (BREATHABLE) -->
+            <section data-transition="fade">
+                <div class="flex-center">
+                    <div class="profile-card">
+                        <img src="https://g-74426567-eng.github.io/lac/lac.jpg" alt="李亚才董事长" class="profile-img">
+                        <div class="profile-text">
+                            <h2>董事长致词</h2>
+                            <span class="subtitle-my">Ucapan Pengerusi Lembaga Pengurus Sekolah</span>
+                            
+                            <h3>李亚才 先生</h3>
+                            <p class="name-roman">En. Lee Ah Chai</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 4: PTA Chairman's Profile (BREATHABLE) -->
+            <section data-transition="fade">
+                <div class="flex-center">
+                    <div class="profile-card">
+                        <img src="https://g-74426567-eng.github.io/loh/loh.jpg" alt="罗建彪主席" class="profile-img">
+                        <div class="profile-text">
+                            <h2>家协主席致词</h2>
+                            <span class="subtitle-my">Ucapan Pengerusi PIBG</span>
+                            
+                            <h3>罗建彪 先生</h3>
+                            <p class="name-roman">En. Loh Kian Piaw</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 5: Principal's Profile & Report -->
+            <section data-transition="fade">
+                <div class="split-layout" style="padding-top: 50px;">
+                    <div class="left-col" style="background: #FFF; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); text-align: center;">
+                        <h2 style="font-size: 2.2em; margin-bottom: 10px;">校务报告</h2>
+                        <span class="subtitle-my" style="text-align: center;">Laporan Guru Besar</span>
+                        <img src="https://g-74426567-eng.github.io/tys/tys.jpg" alt="陈韵思校长" style="width: 200px; height: 260px; object-fit: cover; object-position: top; border-radius: 12px; margin: 15px 0;">
+                        <h3 style="font-size: 2em; color: var(--text-navy); margin-bottom: 0;">陈韵思 校长</h3>
+                        <p class="name-roman" style="font-size: 1.2em; color: var(--accent-gold); font-family: 'Lora';">Pn. Tan Yun Sze</p>
+                    </div>
+                    
+                    <div class="right-col">
+                        <ul class="achievement-list">
+                            <li>
+                                <h4>📚 提升学术与品格修养</h4>
+                                <p>Peningkatan Akademik (PBD) & Sahsiah Murid</p>
+                            </li>
+                            <li>
+                                <h4>🏆 课外活动卓越表现</h4>
+                                <p>Kecemerlangan Kokurikulum & Sukan (MSSD)</p>
+                            </li>
+                            <li>
+                                <h4>🏫 优化校园基础设施</h4>
+                                <p>Naik Taraf Infrastruktur & Perpustakaan</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 6: Confirmation of Minutes -->
+            <section data-transition="slide">
+                <div class="flex-center">
+                    <h2>复准前期大会议案</h2>
+                    <span class="subtitle-my" style="margin-bottom: 20px !important;">Pengesahan Minit Mesyuarat Agung yang Lalu</span>
+                    
+                    <div style="width: 250px; height: 250px; border: 3px dashed var(--accent-gold); border-radius: 15px; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 30px auto; background: rgba(255,255,255,0.7);">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="var(--text-mocha)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 15px;">
+                            <path d="M3 3h6v6H3z"></path><path d="M15 3h6v6h-6z"></path><path d="M3 15h6v6H3z"></path><path d="M15 15h6v6h-6z"></path>
+                        </svg>
+                        <p style="font-size: 1.1em; color: var(--text-navy); margin-bottom: 0;">大会手册二维码区</p>
+                        <p style="font-family: 'Lora'; font-size: 0.85em; color: var(--text-mocha);">Ruang Kod QR</p>
+                    </div>
+
+                    <p style="font-family: 'Noto Serif SC', serif; font-size: 2em; color: var(--text-navy);">请扫描二维码或参阅小册子</p>
+                    <p style="font-family: 'Lora', serif; font-size: 1.3em; color: var(--text-mocha); font-style: italic;">Sila imbas kod QR atau rujuk buku program</p>
+                </div>
+            </section>
+
+            <!-- Slide 7: Secretary Report (Perfect Clown Framing) -->
+            <section data-transition="slide">
+                <div class="split-layout" style="padding-top: 30px;">
+                    <div class="left-col">
+                        <h2 style="font-size: 2.8em;">秘书报告</h2>
+                        <span class="subtitle-my">Laporan Setiausaha</span>
+                        <div class="elegant-divider" style="width: 100px; margin: 20px 0;"><span></span></div>
+                        <h3 style="font-size: 2.2em; color: var(--accent-jade);">2025年 会务回顾</h3>
+                        <p style="font-family: 'Lora', serif; font-size: 1.2em; color: var(--text-mocha); font-style: italic;">Imbasan Aktiviti Tahunan 2025</p>
+                    </div>
+                    
+                    <div class="right-col photo-grid">
+                        <img src="https://g-74426567-eng.github.io/ap/cd.jpg" alt="中秋">
+                        <img src="https://g-74426567-eng.github.io/ap/bt.jpg" alt="篮球">
+                        <img src="https://g-74426567-eng.github.io/ap/gp.jpg" alt="毕业">
+                        <img src="https://g-74426567-eng.github.io/ap/camp.jpg" alt="营火">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 8: Financial Report -->
+            <section data-transition="slide">
+                <div style="padding-top: 20px;">
+                    <h2>财政报告</h2>
+                    <span class="subtitle-my" style="margin-bottom: 20px !important;">Laporan Kewangan (Berakhir 31/12/2025)</span>
+                    
+                    <div class="split-layout">
+                        <div class="left-col golden-panel">
+                            <h3>🏦 银行结存</h3>
+                            <p class="my-text">Baki Bank Semasa</p>
+                            <div class="amount">RM 113,937.34</div>
+                            
+                            <hr style="border-top: 1px solid rgba(255,255,255,0.4); margin: 20px 0;">
+                            
+                            <h3>📚 提升图书馆款项</h3>
+                            <p class="my-text">Dana Naik Taraf Perpustakaan</p>
+                            <div class="amount" style="color: var(--positive-green);">RM 154,640.00</div>
+                        </div>
+
+                        <div class="right-col chart-grid">
+                            <div class="chart-box">
+                                <canvas id="incomeChart"></canvas>
+                            </div>
+                            <div class="chart-box">
+                                <canvas id="expenseChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 9: Proposals -->
+            <section data-transition="slide">
+                <div class="flex-center">
+                    <h2>讨论及通过大会提案</h2>
+                    <span class="subtitle-my">Perbahasan dan Meluluskan Usul</span>
+                    
+                    <div class="notice-box">
+                        <h4 style="color: var(--accent-jade); font-size: 1.8em; margin-bottom: 20px;">提案整理中 / Sedang Diproses</h4>
+                        <p style="font-size: 1.5em; margin-bottom: 15px;">大会提案将于 <strong style="color: var(--text-navy);">2026年3月10日</strong> 截止后更新。</p>
+                        <p style="font-family: 'Lora'; font-size: 1.2em; color: var(--text-mocha);">Slaid akan dikemaskini selepas 10 Mac 2026.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 10: 2026-2028 Committee -->
+            <section data-transition="fade">
+                <div class="flex-center">
+                    <h2 style="font-size: 2.4em;">宣布 2026-2028 董家协初选名单</h2>
+                    <span class="subtitle-my">Pengumuman Senarai Awal Jawatankuasa 2026-2028</span>
+                    
+                    <div class="notice-box">
+                        <h4 style="color: var(--accent-jade); font-size: 1.8em; margin-bottom: 20px;">提名进行中 / Pencalonan Dibuka</h4>
+                        <p style="font-size: 1.5em; margin-bottom: 15px;">候选人名单将于 <strong style="color: var(--text-navy);">2026年3月10日</strong> 提名截止后公布。</p>
+                        <p style="font-family: 'Lora'; font-size: 1.2em; color: var(--text-mocha);">Senarai calon akan diumumkan selepas 10 Mac 2026.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 11: Other Matters -->
+            <section data-transition="slide">
+                <div class="flex-center">
+                    <h2 style="font-size: 2.8em;">其他事项</h2>
+                    <span class="subtitle-my">Hal-hal Lain</span>
+                    
+                    <div class="notice-box" style="width: 60%; padding: 60px;">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--accent-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 20px;">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                        </svg>
+                        <p style="font-size: 1.6em; color: var(--text-navy); font-weight: 700; margin-bottom: 10px;">开放讨论</p>
+                        <p style="font-family: 'Lora'; font-size: 1.3em; color: var(--text-mocha);">Sesi Perbincangan Terbuka</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 12: End -->
+            <section data-transition="zoom">
+                <div class="flex-center">
+                    <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="var(--accent-jade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 30px;">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                    
+                    <h1 style="font-size: 4.5em; color: var(--accent-jade); margin-bottom: 15px;">礼 成</h1>
+                    <div class="elegant-divider" style="width: 200px; margin: 20px auto;"><span></span></div>
+                    
+                    <h2 style="font-family: 'Lora', serif; font-size: 2.2em; color: var(--text-navy); letter-spacing: 4px;">TERIMA KASIH</h2>
+                    <p style="margin-top: 30px; font-size: 1.8em; letter-spacing: 8px; color: var(--text-mocha);">感谢您的拨冗出席</p>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.js"></script>
+    <script>
+        // Subtle Music Toggle
+        let isPlaying = false;
+        function toggleMusic() {
+            const bgm = document.getElementById("bgMusic");
+            const icon = document.getElementById("musicIcon");
+            if(isPlaying) {
+                bgm.pause();
+                icon.classList.remove("music-playing");
+            } else {
+                bgm.play();
+                icon.classList.add("music-playing");
+            }
+            isPlaying = !isPlaying;
+        }
+
+        // Reveal.js Initialization
+        Reveal.initialize({
+            hash: true, controls: true, progress: true, center: true,
+            transition: 'fade', backgroundTransition: 'fade',
+            width: 1366, height: 900, margin: 0.08, minScale: 0.2, maxScale: 2.0
+        });
+
+        // Charts Initialization
+        let chartsRendered = false;
+        Reveal.on('slidechanged', event => {
+            if (event.indexh === 7 && !chartsRendered) {
+                renderCharts();
+                chartsRendered = true;
+            }
+        });
+
+        function renderCharts() {
+            Chart.defaults.color = '#2A2421';
+            Chart.defaults.font.family = "'Noto Sans SC', sans-serif";
+            Chart.defaults.font.size = 14; 
+            Chart.defaults.font.weight = '600';
+
+            const palette = { navy: '#1B2A47', jade: '#2E5A4E', gold: '#C29B57', mocha: '#8A7B6D', blush: '#D4A5A5' };
+
+            // Income Chart
+            const ctxIncome = document.getElementById('incomeChart').getContext('2d');
+            new Chart(ctxIncome, {
+                type: 'bar',
+                data: {
+                    labels:['热心报效', '节约报效', '其他'],
+                    datasets:[{
+                        label: 'RM', data:[7123, 17000, 1491.85],
+                        backgroundColor:[palette.navy, palette.jade, palette.gold], borderRadius: 4
+                    }]
+                },
+                options: {
+                    responsive: true, maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        title: { display: true, text: '核心收入 (Pendapatan)', font: { family: "'Noto Serif SC'", size: 20 }, color: palette.navy }
+                    }
+                }
+            });
+
+            // Expense Chart
+            const ctxExpense = document.getElementById('expenseChart').getContext('2d');
+            new Chart(ctxExpense, {
+                type: 'doughnut',
+                data: {
+                    labels:['维修', '活动', '津贴', '纪念品', '用品'],
+                    datasets:[{
+                        data:[27377.30, 22838.59, 6769.50, 2020.90, 2645.24],
+                        backgroundColor:[palette.navy, palette.jade, palette.gold, palette.mocha, palette.blush],
+                        borderWidth: 2, borderColor: '#FCFAF5'
+                    }]
+                },
+                options: {
+                    responsive: true, maintainAspectRatio: false, cutout: '60%',
+                    plugins: {
+                        legend: { position: 'right', labels: { font: { size: 14 } } },
+                        title: { display: true, text: '主要支出 (Perbelanjaan)', font: { family: "'Noto Serif SC'", size: 20 }, color: palette.navy }
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>
